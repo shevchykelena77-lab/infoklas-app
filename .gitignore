@@ -1,0 +1,9 @@
+# .gitignore
+.env
+vendor/
+node_modules/
+storage/logs/*.log
+storage/cache/
+.DS_Store
+Thumbs.db
+.idea/

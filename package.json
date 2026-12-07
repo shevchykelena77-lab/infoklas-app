@@ -1,0 +1,17 @@
+{
+  "name": "infoklas-app",
+  "version": "1.0.0",
+  "description": "Навчальний вебзастосунок «Інфо-клас»",
+  "directories": {
+    "doc": "docs",
+    "test": "tests"
+  },
+  "scripts": {
+    "format": "prettier --write public",
+    "lint": "eslint public/js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "private": true
+}
