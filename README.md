@@ -37,3 +37,10 @@ php -S localhost:8000 -t public
 ## Автор
 
 Студент (прізвище, ім'я, група).
+## Запуск
+
+```bash
+php -S localhost:8000 -t public
+```
+
+Перевірка: відкрийте http://localhost:8000/health. Сервер повертає JSON зі status ok.
